@@ -1,0 +1,24 @@
+# Local files: the kit builds what git tracks plus the untracked files git does not ignore, so keep these out.
+# Keys for local runs (--env-file) stay out of git and out of the build.
+*.env
+.venv/
+__pycache__/
+*.pyc
+runs/
+
+# Local tooling and OS files
+.remember/
+.DS_Store
+.idea/
+.vscode/
+
+# Plan workspaces for local tooling
+.superpowers/
+
+# Notes for local coding agents, kept out of the repository and the build
+.claude.local.md
+CLAUDE.md
+AGENTS.md
+
+# Hand labels for tier-1 scoring hold task content
+eval/tier1-labels.json

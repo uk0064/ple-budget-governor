@@ -1,0 +1,42 @@
+# The competition kit's entry check, on every pull request to main (so a merge waits for it), on every push
+# to main, and on demand: it builds the entry, probes a stand-in model through the kit's egress proxy, and
+# checks that the harness starts and listens. No secrets and no model spend: the smoke task, which needs a
+# real model, is skipped.
+name: kit check
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  kit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          path: entry
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          repository: google-research/ple
+          path: kit
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - name: Start the stand-in model
+        run: |
+          python3 entry/devtools/stub_model.py --port 8711 &
+          printf 'MODEL_PROXY_URL=http://localhost:8711/v1\nMODEL_PROXY_KEY=stand-in-key\n' > "$RUNNER_TEMP/kit.env"
+      - name: kit check
+        working-directory: kit
+        run: uv run python -m kit check --no-smoke --env-file "$RUNNER_TEMP/kit.env" ../entry
+      - name: kit artifacts
+        if: hashFiles('entry/artifacts/**') != ''
+        working-directory: kit
+        run: uv run python -m kit artifacts ../entry

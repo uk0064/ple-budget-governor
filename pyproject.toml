@@ -1,0 +1,44 @@
+[project]
+name = "ple-harness"
+version = "0.0.0"
+description = "Engineering-assurance harness for Physical-Engineering's Last Exam"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = [
+    "openai==3.26.1",
+    "websockets==15.0.1",
+    # Engineering libraries, imported only in workstation/ inside worker processes.
+    "pdfplumber==0.11.11",
+    "pypdfium2==5.15.2",
+    "ezdxf==1.4.5",
+    "ifcopenshell==0.9.0.post1",
+    "openpyxl==3.1.5",
+    "python-docx==1.2.0",
+    "rapidocr-onnxruntime==1.4.4",
+    "opencv-python-headless==5.1.0.95",
+    "pillow==13.0.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-asyncio>=0.24", "pyyaml>=6", "ruff"]
+
+[tool.uv]
+package = false
+# rapidocr asks for the GUI build of OpenCV, which needs libGL; the headless build provides the same cv2
+exclude-dependencies = ["opencv-python"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["docker: needs a running Docker daemon"]
+
+[tool.ruff]
+line-length = 120
+# Copies of the kit protocol module and the official sample harness, kept in their own 2-space style; and the
+# dev-set artifacts, which hold the scripts the model wrote during its runs, kept as it left them.
+extend-exclude = ["devtools/fake_eval/protocol.py", "serve.py", "taskbridge.py", "artifacts"]
+include = ["*.py"]
+# Uploaded to task containers, whose Python may be as old as 3.9.
+per-file-target-version = { "toolbelt/**" = "py39" }

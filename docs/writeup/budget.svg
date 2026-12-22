@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Extra budget helped on rubric tasks</title>
+<desc id="desc">At targets of $0.69, $1.38 and $2.75, automated tasks cost $0.73, $1.43 and $2.63 and scored 0.035, 0.088 and 0.089. Rubric tasks cost $0.73, $1.26 and $2.21 and scored 0.280, 0.300 and 0.364.</desc>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="64" y="50" width="44" height="6" rx="0" fill="#00796D" stroke="none" stroke-width="1"/>
+<text x="126" y="61" font-size="22" fill="#00796D" font-weight="700" text-anchor="start" letter-spacing="2">PLE    /    EFFICIENCY</text>
+<text x="1536" y="61" font-size="22" fill="#4D6273" font-weight="700" text-anchor="end" letter-spacing="2">FIG. 04</text>
+<text x="64" y="133" font-size="52" fill="#112B43" font-weight="700" text-anchor="start" letter-spacing="0">Extra budget helped on rubric tasks</text>
+<text x="64" y="184" font-size="28" fill="#4D6273" font-weight="400" text-anchor="start" letter-spacing="0">Gemini 3.8 Flash  /  Earlier harness  /  Six tasks per panel, one run at each budget target</text>
+<text x="145" y="261" font-size="33" fill="#112B43" font-weight="700" text-anchor="start" letter-spacing="0">Automated checks</text>
+<text x="744" y="261" font-size="24" fill="#00796D" font-weight="700" text-anchor="end" letter-spacing="0">+0.001 at full budget</text>
+<path d="M145 615 L744 615" fill="none" stroke="#4D6273" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="123" y="624" font-size="25" fill="#4D6273" font-weight="400" text-anchor="end" letter-spacing="0">0.0</text>
+<path d="M145 539 L744 539" fill="none" stroke="#CBD7DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="123" y="548" font-size="25" fill="#4D6273" font-weight="400" text-anchor="end" letter-spacing="0">0.1</text>
+<path d="M145 463 L744 463" fill="none" stroke="#CBD7DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="123" y="472" font-size="25" fill="#4D6273" font-weight="400" text-anchor="end" letter-spacing="0">0.2</text>
+<path d="M145 387 L744 387" fill="none" stroke="#CBD7DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="123" y="396" font-size="25" fill="#4D6273" font-weight="400" text-anchor="end" letter-spacing="0">0.3</text>
+<path d="M145 311 L744 311" fill="none" stroke="#CBD7DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="123" y="320" font-size="25" fill="#4D6273" font-weight="400" text-anchor="end" letter-spacing="0">0.4</text>
+<path d="M168.96 615 L168.96 624" fill="none" stroke="#4D6273" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="168.96" y="656" font-size="24" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">$0.50</text>
+<path d="M288.76 615 L288.76 624" fill="none" stroke="#4D6273" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="288.76" y="656" font-size="24" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">$1.00</text>
+<path d="M408.56000000000006 615 L408.56000000000006 624" fill="none" stroke="#4D6273" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="408.56000000000006" y="656" font-size="24" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">$1.50</text>
+<path d="M528.36 615 L528.36 624" fill="none" stroke="#4D6273" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="528.36" y="656" font-size="24" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">$2.00</text>
+<path d="M648.1600000000001 615 L648.1600000000001 624" fill="none" stroke="#4D6273" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="648.1600000000001" y="656" font-size="24" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">$2.50</text>
+<path d="M223.6920676 588.52768 L392.59928560000003 547.92392 L678.14594 547.5424" fill="none" stroke="#00796D" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="223.6920676" cy="588.52768" r="12" fill="#00796D" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="176.6920676" y="536.52768" width="94" height="32" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="223.6920676" y="564.52768" font-size="29" fill="#00796D" font-weight="700" text-anchor="middle" letter-spacing="0">0.035</text>
+<circle cx="392.59928560000003" cy="547.92392" r="12" fill="#00796D" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="345.59928560000003" y="495.92391999999995" width="94" height="32" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="392.59928560000003" y="523.92392" font-size="29" fill="#00796D" font-weight="700" text-anchor="middle" letter-spacing="0">0.088</text>
+<circle cx="678.14594" cy="547.5424" r="12" fill="#00796D" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="631.14594" y="495.54240000000004" width="94" height="32" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="678.14594" y="523.5424" font-size="29" fill="#00796D" font-weight="700" text-anchor="middle" letter-spacing="0">0.089</text>
+<text x="920" y="261" font-size="33" fill="#112B43" font-weight="700" text-anchor="start" letter-spacing="0">Rubric judge</text>
+<text x="1519" y="261" font-size="24" fill="#00796D" font-weight="700" text-anchor="end" letter-spacing="0">+0.064 at full budget</text>
+<path d="M920 615 L1519 615" fill="none" stroke="#4D6273" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="898" y="624" font-size="25" fill="#4D6273" font-weight="400" text-anchor="end" letter-spacing="0">0.0</text>
+<path d="M920 539 L1519 539" fill="none" stroke="#CBD7DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="898" y="548" font-size="25" fill="#4D6273" font-weight="400" text-anchor="end" letter-spacing="0">0.1</text>
+<path d="M920 463 L1519 463" fill="none" stroke="#CBD7DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="898" y="472" font-size="25" fill="#4D6273" font-weight="400" text-anchor="end" letter-spacing="0">0.2</text>
+<path d="M920 387 L1519 387" fill="none" stroke="#CBD7DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="898" y="396" font-size="25" fill="#4D6273" font-weight="400" text-anchor="end" letter-spacing="0">0.3</text>
+<path d="M920 311 L1519 311" fill="none" stroke="#CBD7DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="898" y="320" font-size="25" fill="#4D6273" font-weight="400" text-anchor="end" letter-spacing="0">0.4</text>
+<path d="M943.96 615 L943.96 624" fill="none" stroke="#4D6273" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="943.96" y="656" font-size="24" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">$0.50</text>
+<path d="M1063.76 615 L1063.76 624" fill="none" stroke="#4D6273" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="1063.76" y="656" font-size="24" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">$1.00</text>
+<path d="M1183.56 615 L1183.56 624" fill="none" stroke="#4D6273" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="1183.56" y="656" font-size="24" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">$1.50</text>
+<path d="M1303.3600000000001 615 L1303.3600000000001 624" fill="none" stroke="#4D6273" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="1303.3600000000001" y="656" font-size="24" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">$2.00</text>
+<path d="M1423.16 615 L1423.16 624" fill="none" stroke="#4D6273" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="1423.16" y="656" font-size="24" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">$2.50</text>
+<path d="M998.113194 401.88156000000004 L1127.141388 387.04179999999997 L1353.1589432 338.04004" fill="none" stroke="#00796D" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="998.113194" cy="401.88156000000004" r="12" fill="#00796D" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="951.113194" y="349.88156000000004" width="94" height="32" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="998.113194" y="377.88156000000004" font-size="29" fill="#00796D" font-weight="700" text-anchor="middle" letter-spacing="0">0.280</text>
+<circle cx="1127.141388" cy="387.04179999999997" r="12" fill="#00796D" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="1080.141388" y="335.04179999999997" width="94" height="32" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1127.141388" y="363.04179999999997" font-size="29" fill="#00796D" font-weight="700" text-anchor="middle" letter-spacing="0">0.300</text>
+<circle cx="1353.1589432" cy="338.04004" r="12" fill="#00796D" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="1306.1589432" y="286.04004" width="94" height="32" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1353.1589432" y="314.04004" font-size="29" fill="#00796D" font-weight="700" text-anchor="middle" letter-spacing="0">0.364</text>
+<text x="64" y="296" font-size="21" fill="#4D6273" font-weight="700" text-anchor="start" letter-spacing="0">Score</text>
+<text x="835" y="296" font-size="21" fill="#4D6273" font-weight="700" text-anchor="start" letter-spacing="0">Score</text>
+<text x="800" y="713" font-size="27" fill="#112B43" font-weight="700" text-anchor="middle" letter-spacing="0">Mean model spend per task (US dollars)</text>
+<text x="800" y="772" font-size="26" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">Across all 12 tasks, targets of $0.69, $1.38 and $2.75 yielded mean costs of $0.73, $1.35 and $2.42.</text>
+<path d="M64 814 L1536 814" fill="none" stroke="#CBD7DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="64" y="861" font-size="25" fill="#4D6273" font-weight="400" text-anchor="start" letter-spacing="0">Mean scores across all 12 tasks rose from 0.158 to 0.194 to 0.227. Changes above compare full with half budget.</text>
+</svg>

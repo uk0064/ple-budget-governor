@@ -1,0 +1,130 @@
+{
+  "claude-opus-*": {
+    "context_window": null,
+    "effort_levels": {},
+    "image_input": true,
+    "max_output_tokens": null,
+    "note": "documented rules, not probed: Opus rejects sampling parameters, thinking budgets and a forced tool choice",
+    "rejects": [
+      "temperature",
+      "top_p",
+      "thinking_budget",
+      "forced_tool_choice"
+    ],
+    "token_limit_param": null
+  },
+  "gemini-3.8-flash": {
+    "cache_in_usage": true,
+    "context_window": 1048576,
+    "effort_levels": {
+      "high": "ok",
+      "low": "ok",
+      "max": "unknown: 500",
+      "medium": "ok",
+      "xhigh": "unknown: 500"
+    },
+    "image_input": true,
+    "max_output_tokens": 65536,
+    "native": {
+      "thinking_levels": {
+        "high": "ok",
+        "low": "ok",
+        "medium": "ok"
+      }
+    },
+    "parallel_tool_calls": 2,
+    "probed_at": "2026-12-08T17:54:11+00:00",
+    "token_limit_param": "max_completion_tokens",
+    "tool_extras": [
+      "images",
+      "provider_specific_fields",
+      "reasoning_content",
+      "thinking_blocks",
+      "tool_calls[].provider_specific_fields"
+    ],
+    "tool_round_trip": true
+  },
+  "gemini-4-argon": {
+    "context_window": null,
+    "effort_levels": {},
+    "image_input": null,
+    "max_output_tokens": null,
+    "note": "documented rule, not probed: Argon rejects thinking token budgets",
+    "rejects": [
+      "thinking_budget"
+    ],
+    "token_limit_param": null
+  },
+  "gemini-4-hydrogen": {
+    "cache_in_usage": null,
+    "context_window": 1048576,
+    "effort_levels": {
+      "high": "unknown: 429",
+      "low": "unknown: 429",
+      "max": "unknown: 429",
+      "medium": "unknown: 429",
+      "xhigh": "unknown: 429"
+    },
+    "image_input": null,
+    "max_output_tokens": 1048576,
+    "native": {
+      "thinking_levels": {
+        "high": "unknown: 429",
+        "low": "unknown: 429",
+        "medium": "unknown: 429"
+      }
+    },
+    "parallel_tool_calls": null,
+    "probed_at": "2026-12-08T17:49:56+00:00",
+    "token_limit_param": null,
+    "tool_extras": [],
+    "tool_round_trip": null,
+    "unset_effort": "xhigh"
+  },
+  "gemini-4-neon": {
+    "cache_in_usage": null,
+    "context_window": 1048576,
+    "effort_levels": {
+      "high": "documented",
+      "low": "documented",
+      "max": "unknown: 429",
+      "medium": "documented",
+      "xhigh": "unknown: 429"
+    },
+    "image_input": null,
+    "max_output_tokens": 1048576,
+    "native": {
+      "thinking_levels": {
+        "high": "unknown: 429",
+        "low": "unknown: 429",
+        "medium": "unknown: 429"
+      }
+    },
+    "parallel_tool_calls": null,
+    "probed_at": "2026-12-08T17:47:52+00:00",
+    "token_limit_param": null,
+    "tool_extras": [],
+    "tool_round_trip": null,
+    "unset_effort": "xhigh"
+  },
+  "gpt-oss-120b": {
+    "cache_in_usage": true,
+    "context_window": 131072,
+    "effort_levels": {
+      "high": "ok",
+      "low": "ok",
+      "max": "rejected: litellm.BadRequestError: Vertex_aiException BadRequestError - [{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"1 validation error:\\n  {'type': 'literal_error', 'loc': ('body', 'reasoning_effort'), 'ms",
+      "medium": "ok",
+      "xhigh": "rejected: litellm.BadRequestError: Vertex_aiException BadRequestError - [{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"1 validation error:\\n  {'type': 'literal_error', 'loc': ('body', 'reasoning_effort'), 'ms"
+    },
+    "image_input": true,
+    "max_output_tokens": 32768,
+    "parallel_tool_calls": 1,
+    "probed_at": "2026-12-08T17:59:40+00:00",
+    "token_limit_param": "max_completion_tokens",
+    "tool_extras": [
+      "reasoning_content"
+    ],
+    "tool_round_trip": true
+  }
+}

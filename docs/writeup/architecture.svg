@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">The budget governor keeps a draft in the loop</title>
+<desc id="desc">Task intake leads to a model and tool loop with cost feedback and a final file audit. Drafting begins at 20%, reminders at 25%, checking at 70%, QA at 80%, issue at 85% and summary at 95%.</desc>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="64" y="50" width="44" height="6" rx="0" fill="#00796D" stroke="none" stroke-width="1"/>
+<text x="126" y="61" font-size="22" fill="#00796D" font-weight="700" text-anchor="start" letter-spacing="2">PLE    /    ARCHITECTURE</text>
+<text x="1536" y="61" font-size="22" fill="#4D6273" font-weight="700" text-anchor="end" letter-spacing="2">FIG. 02</text>
+<text x="64" y="133" font-size="52" fill="#112B43" font-weight="700" text-anchor="start" letter-spacing="0">The budget governor keeps a draft in the loop</text>
+<text x="64" y="184" font-size="28" fill="#4D6273" font-weight="400" text-anchor="start" letter-spacing="0">The harness uses the larger of two fractions, time elapsed and model budget spent, to schedule each stage.</text>
+<rect x="70" y="268" width="143" height="64" rx="3" fill="#E4EEF7" stroke="none" stroke-width="1"/>
+<text x="143" y="309" font-size="25" fill="#112B43" font-weight="700" text-anchor="middle" letter-spacing="0">Read</text>
+<text x="70" y="250" font-size="23" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">0%</text>
+<rect x="216" y="268" width="143" height="64" rx="3" fill="#E4EEF7" stroke="none" stroke-width="1"/>
+<text x="289" y="309" font-size="25" fill="#112B43" font-weight="700" text-anchor="middle" letter-spacing="0">Basis</text>
+<text x="216" y="250" font-size="23" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">10%</text>
+<rect x="362" y="268" width="727" height="64" rx="3" fill="#00796D" stroke="none" stroke-width="1"/>
+<text x="727" y="309" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">Draft and revise</text>
+<text x="362" y="250" font-size="23" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">20%</text>
+<rect x="1092" y="268" width="143" height="64" rx="3" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="1165" y="309" font-size="25" fill="#112B43" font-weight="700" text-anchor="middle" letter-spacing="0">Check</text>
+<text x="1092" y="250" font-size="23" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">70%</text>
+<rect x="1238" y="268" width="70" height="64" rx="3" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="1274.5" y="309" font-size="25" fill="#112B43" font-weight="700" text-anchor="middle" letter-spacing="0">QA</text>
+<text x="1238" y="250" font-size="23" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">80%</text>
+<rect x="1311" y="268" width="143" height="64" rx="3" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="1384" y="309" font-size="25" fill="#112B43" font-weight="700" text-anchor="middle" letter-spacing="0">Issue</text>
+<text x="1311" y="250" font-size="23" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">85%</text>
+<rect x="1457" y="268" width="70" height="64" rx="3" fill="#112B43" stroke="none" stroke-width="1"/>
+<text x="1493.5" y="309" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">End</text>
+<text x="1457" y="250" font-size="23" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">95%</text>
+<text x="1530" y="250" font-size="23" fill="#4D6273" font-weight="400" text-anchor="middle" letter-spacing="0">100%</text>
+<circle cx="435" cy="332" r="9" fill="#BA491F" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M435 341 V373 H459" fill="none" stroke="#BA491F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="474" y="382" font-size="26" fill="#BA491F" font-weight="700" text-anchor="start" letter-spacing="0">25%   First draft due</text>
+<text x="1528" y="382" font-size="26" fill="#112B43" font-weight="700" text-anchor="end" letter-spacing="0">95%   Tools close for the summary</text>
+<rect x="64" y="461" width="312" height="215" rx="8" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="89" y="511" font-size="32" fill="#00796D" font-weight="700" text-anchor="start" letter-spacing="0">Task intake</text>
+<text x="89" y="559" font-size="26" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">Read instructions.</text>
+<text x="89" y="598" font-size="26" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">Identify the files</text>
+<text x="89" y="637" font-size="26" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">to deliver.</text>
+<path d="M386 570 L430 570" fill="none" stroke="#00796D" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M420 562 L430 570 L420 578" fill="none" stroke="#00796D" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="444" y="461" width="331" height="215" rx="8" fill="#F3F7F9" stroke="none" stroke-width="1"/>
+<text x="469" y="511" font-size="32" fill="#112B43" font-weight="700" text-anchor="start" letter-spacing="0">Model</text>
+<text x="469" y="559" font-size="26" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">Plan, request tools</text>
+<text x="469" y="598" font-size="26" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">and revise using</text>
+<text x="469" y="637" font-size="26" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">budget reminders.</text>
+<path d="M785 570 L829 570" fill="none" stroke="#00796D" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M819 562 L829 570 L819 578" fill="none" stroke="#00796D" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="843" y="461" width="329" height="215" rx="8" fill="#F3F7F9" stroke="none" stroke-width="1"/>
+<text x="868" y="511" font-size="32" fill="#112B43" font-weight="700" text-anchor="start" letter-spacing="0">Tools</text>
+<text x="868" y="559" font-size="26" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">Read sources, run</text>
+<text x="868" y="598" font-size="26" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">calculations and</text>
+<text x="868" y="637" font-size="26" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">write files.</text>
+<path d="M1182 570 L1226 570" fill="none" stroke="#00796D" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1216 562 L1226 570 L1216 578" fill="none" stroke="#00796D" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1240" y="461" width="296" height="215" rx="8" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="1265" y="511" font-size="32" fill="#00796D" font-weight="700" text-anchor="start" letter-spacing="0">File audit</text>
+<text x="1265" y="559" font-size="26" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">Check paths and</text>
+<text x="1265" y="598" font-size="26" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">parse files before</text>
+<text x="1265" y="637" font-size="26" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">the final answer.</text>
+<path d="M1007 678 V720 H610 V680" fill="none" stroke="#00796D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M602 690 L610 680 L618 690" fill="none" stroke="#00796D" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="686" y="696" width="247" height="42" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="809" y="728" font-size="24" fill="#00796D" font-weight="700" text-anchor="middle" letter-spacing="0">Results and spend</text>
+<path d="M1388 678 V777 H510 V680" fill="none" stroke="#00796D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M502 690 L510 680 L518 690" fill="none" stroke="#00796D" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="674" y="754" width="545" height="44" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="946" y="785" font-size="24" fill="#00796D" font-weight="700" text-anchor="middle" letter-spacing="0">Missing or unreadable files go back for repair</text>
+<path d="M610 403 L610 452" fill="none" stroke="#BA491F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M602 442 L610 452 L618 442" fill="none" stroke="#BA491F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M64 814 L1536 814" fill="none" stroke="#CBD7DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="64" y="861" font-size="25" fill="#4D6273" font-weight="400" text-anchor="start" letter-spacing="0">The sample provides the model and tools. The harness adds scheduling, file tracking and feedback before the agent stops.</text>
+</svg>

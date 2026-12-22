@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Half the available points stayed out of reach</title>
+<desc id="desc">The share of points never earned was 78% for fill compaction, 57% for the spillway, 53% for footing settlement, 51% for convergence, 38% for landscape revision and 36% for fire validation.</desc>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="64" y="50" width="44" height="6" rx="0" fill="#00796D" stroke="none" stroke-width="1"/>
+<text x="126" y="61" font-size="22" fill="#00796D" font-weight="700" text-anchor="start" letter-spacing="2">PLE    /    REPEATED RUNS</text>
+<text x="1536" y="61" font-size="22" fill="#4D6273" font-weight="700" text-anchor="end" letter-spacing="2">FIG. 03</text>
+<text x="64" y="133" font-size="52" fill="#112B43" font-weight="700" text-anchor="start" letter-spacing="0">Half the available points stayed out of reach</text>
+<text x="64" y="184" font-size="28" fill="#4D6273" font-weight="400" text-anchor="start" letter-spacing="0">Across six rubric tasks, an average of 52% of points went unearned in every run.</text>
+<rect x="64" y="230" width="26" height="26" rx="3" fill="#00796D" stroke="none" stroke-width="1"/>
+<text x="104" y="252" font-size="27" fill="#112B43" font-weight="700" text-anchor="start" letter-spacing="0">Earned every time</text>
+<rect x="512" y="230" width="26" height="26" rx="3" fill="#B9E1D5" stroke="none" stroke-width="1"/>
+<text x="552" y="252" font-size="27" fill="#112B43" font-weight="700" text-anchor="start" letter-spacing="0">Earned sometimes</text>
+<rect x="1010" y="230" width="26" height="26" rx="3" fill="#112B43" stroke="none" stroke-width="1"/>
+<text x="1050" y="252" font-size="27" fill="#112B43" font-weight="700" text-anchor="start" letter-spacing="0">Never earned</text>
+<text x="64" y="316" font-size="21" fill="#4D6273" font-weight="700" text-anchor="start" letter-spacing="1.8">TASK</text>
+<text x="493" y="316" font-size="21" fill="#4D6273" font-weight="700" text-anchor="middle" letter-spacing="1.8">RUNS</text>
+<text x="564" y="316" font-size="21" fill="#4D6273" font-weight="700" text-anchor="start" letter-spacing="1.8">SHARE OF AVAILABLE POINTS</text>
+<text x="64" y="379" font-size="28" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">Fill compaction</text>
+<text x="493" y="379" font-size="28" fill="#4D6273" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="564" y="340" width="96.0468" height="58" rx="3" fill="#00796D" stroke="none" stroke-width="1"/>
+<text x="612.0234" y="379" font-size="26" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">10%</text>
+<rect x="663.0468" y="340" width="114.02879999999999" height="58" rx="3" fill="#B9E1D5" stroke="none" stroke-width="1"/>
+<text x="720.0612" y="379" font-size="26" fill="#112B43" font-weight="700" text-anchor="middle" letter-spacing="0">12%</text>
+<rect x="780.0755999999999" y="340" width="753.0216" height="58" rx="3" fill="#112B43" stroke="none" stroke-width="1"/>
+<text x="1156.5864" y="379" font-size="26" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">78%</text>
+<text x="64" y="457" font-size="28" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">Emergency spillway</text>
+<text x="493" y="457" font-size="28" fill="#4D6273" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="564" y="418" width="207.1464" height="58" rx="3" fill="#00796D" stroke="none" stroke-width="1"/>
+<text x="667.5732" y="457" font-size="26" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">22%</text>
+<rect x="774.1464" y="418" width="207.1464" height="58" rx="3" fill="#B9E1D5" stroke="none" stroke-width="1"/>
+<text x="877.7196" y="457" font-size="26" fill="#112B43" font-weight="700" text-anchor="middle" letter-spacing="0">22%</text>
+<rect x="984.2927999999999" y="418" width="548.7072" height="58" rx="3" fill="#112B43" stroke="none" stroke-width="1"/>
+<text x="1258.6463999999999" y="457" font-size="26" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">57%</text>
+<text x="64" y="535" font-size="28" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">Footing settlement</text>
+<text x="493" y="535" font-size="28" fill="#4D6273" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="564" y="496" width="263.5224" height="58" rx="3" fill="#00796D" stroke="none" stroke-width="1"/>
+<text x="695.7612" y="535" font-size="26" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">27%</text>
+<rect x="830.5224000000001" y="496" width="185.082" height="58" rx="3" fill="#B9E1D5" stroke="none" stroke-width="1"/>
+<text x="923.0634" y="535" font-size="26" fill="#112B43" font-weight="700" text-anchor="middle" letter-spacing="0">19%</text>
+<rect x="1018.6044" y="496" width="514.3956" height="58" rx="3" fill="#112B43" stroke="none" stroke-width="1"/>
+<text x="1275.8022" y="535" font-size="26" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">53%</text>
+<text x="64" y="613" font-size="28" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">Fire simulation convergence</text>
+<text x="493" y="613" font-size="28" fill="#4D6273" font-weight="700" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="564" y="574" width="192.9552" height="58" rx="3" fill="#00796D" stroke="none" stroke-width="1"/>
+<text x="660.4775999999999" y="613" font-size="26" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">20%</text>
+<rect x="759.9552" y="574" width="275.7696" height="58" rx="3" fill="#B9E1D5" stroke="none" stroke-width="1"/>
+<text x="897.84" y="613" font-size="26" fill="#112B43" font-weight="700" text-anchor="middle" letter-spacing="0">29%</text>
+<rect x="1038.7248" y="574" width="494.27520000000004" height="58" rx="3" fill="#112B43" stroke="none" stroke-width="1"/>
+<text x="1285.8624" y="613" font-size="26" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">51%</text>
+<text x="64" y="691" font-size="28" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">Landscape sheet revision</text>
+<text x="493" y="691" font-size="28" fill="#4D6273" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="564" y="652" width="97.99080000000001" height="58" rx="3" fill="#00796D" stroke="none" stroke-width="1"/>
+<text x="612.9954" y="691" font-size="26" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">10%</text>
+<rect x="664.9908" y="652" width="501.95399999999995" height="58" rx="3" fill="#B9E1D5" stroke="none" stroke-width="1"/>
+<text x="915.9678" y="691" font-size="26" fill="#112B43" font-weight="700" text-anchor="middle" letter-spacing="0">52%</text>
+<rect x="1169.9448" y="652" width="363.0552" height="58" rx="3" fill="#112B43" stroke="none" stroke-width="1"/>
+<text x="1351.4724" y="691" font-size="26" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">38%</text>
+<text x="64" y="769" font-size="28" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">Fire test validation</text>
+<text x="493" y="769" font-size="28" fill="#4D6273" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="564" y="730" width="370.8312" height="58" rx="3" fill="#00796D" stroke="none" stroke-width="1"/>
+<text x="749.4156" y="769" font-size="26" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">38%</text>
+<rect x="937.8312000000001" y="730" width="244.6656" height="58" rx="3" fill="#B9E1D5" stroke="none" stroke-width="1"/>
+<text x="1060.164" y="769" font-size="26" fill="#112B43" font-weight="700" text-anchor="middle" letter-spacing="0">25%</text>
+<rect x="1185.4968000000001" y="730" width="347.5032" height="58" rx="3" fill="#112B43" stroke="none" stroke-width="1"/>
+<text x="1359.2484000000002" y="769" font-size="26" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">36%</text>
+<path d="M64 814 L1536 814" fill="none" stroke="#CBD7DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="64" y="861" font-size="25" fill="#4D6273" font-weight="400" text-anchor="start" letter-spacing="0">Only full-budget runs that earned points are shown. Each task has equal weight. Rounding can affect totals.</text>
+</svg>

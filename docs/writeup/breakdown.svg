@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">What happened on the 29 dev tasks?</title>
+<desc id="desc">Sample: 12 positive, 16 missing deliverables, 1 unmeasured. Historical harness: 24 positive, 5 delivered zeros. Current export: 15 positive, 3 delivered zeros, 11 absent.</desc>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="64" y="50" width="44" height="6" rx="0" fill="#00796D" stroke="none" stroke-width="1"/>
+<text x="126" y="61" font-size="22" fill="#00796D" font-weight="700" text-anchor="start" letter-spacing="2">PLE    /    FAILURE ANALYSIS</text>
+<text x="1536" y="61" font-size="22" fill="#4D6273" font-weight="700" text-anchor="end" letter-spacing="2">FIG. 01</text>
+<text x="64" y="133" font-size="52" fill="#112B43" font-weight="700" text-anchor="start" letter-spacing="0">What happened on the 29 dev tasks?</text>
+<text x="64" y="184" font-size="28" fill="#4D6273" font-weight="400" text-anchor="start" letter-spacing="0">Gemini 3.8 Flash at a $2.75 target. A missing export and an agent failing to deliver are separate outcomes.</text>
+<rect x="64" y="232" width="26" height="26" rx="3" fill="#00796D" stroke="none" stroke-width="1"/>
+<text x="104" y="254" font-size="25" fill="#112B43" font-weight="700" text-anchor="start" letter-spacing="0">Earned points</text>
+<rect x="370" y="232" width="26" height="26" rx="3" fill="#305EA2" stroke="none" stroke-width="1"/>
+<text x="410" y="254" font-size="25" fill="#112B43" font-weight="700" text-anchor="start" letter-spacing="0">Delivered, scored zero</text>
+<rect x="775" y="232" width="26" height="26" rx="3" fill="#BA491F" stroke="none" stroke-width="1"/>
+<text x="815" y="254" font-size="25" fill="#112B43" font-weight="700" text-anchor="start" letter-spacing="0">No deliverable</text>
+<rect x="1095" y="232" width="26" height="26" rx="3" fill="#E1E8EE" stroke="none" stroke-width="1"/>
+<text x="1135" y="254" font-size="25" fill="#112B43" font-weight="700" text-anchor="start" letter-spacing="0">Unmeasured or absent</text>
+<text x="64" y="340" font-size="27" fill="#112B43" font-weight="700" text-anchor="start" letter-spacing="0">Sample</text>
+<rect x="389" y="300" width="471" height="60" rx="3" fill="#00796D" stroke="none" stroke-width="1"/>
+<text x="624.5" y="341" font-size="29" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="863" y="300" width="629" height="60" rx="3" fill="#BA491F" stroke="none" stroke-width="1"/>
+<text x="1177.5" y="341" font-size="29" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">16</text>
+<rect x="1495" y="300" width="36.5" height="60" rx="3" fill="#E1E8EE" stroke="none" stroke-width="1"/>
+<text x="1513.25" y="341" font-size="29" fill="#112B43" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="64" y="421" font-size="27" fill="#112B43" font-weight="700" text-anchor="start" letter-spacing="0">Historical harness</text>
+<rect x="389" y="381" width="945" height="60" rx="3" fill="#00796D" stroke="none" stroke-width="1"/>
+<text x="861.5" y="422" font-size="29" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">24</text>
+<rect x="1337" y="381" width="194.5" height="60" rx="3" fill="#305EA2" stroke="none" stroke-width="1"/>
+<text x="1434.25" y="422" font-size="29" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<text x="64" y="502" font-size="27" fill="#112B43" font-weight="700" text-anchor="start" letter-spacing="0">Current export</text>
+<rect x="389" y="462" width="589.5" height="60" rx="3" fill="#00796D" stroke="none" stroke-width="1"/>
+<text x="683.75" y="503" font-size="29" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">15</text>
+<rect x="981.5" y="462" width="115.5" height="60" rx="3" fill="#305EA2" stroke="none" stroke-width="1"/>
+<text x="1039.25" y="503" font-size="29" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="1100" y="462" width="431.5" height="60" rx="3" fill="#E1E8EE" stroke="none" stroke-width="1"/>
+<text x="1315.75" y="503" font-size="29" fill="#112B43" font-weight="700" text-anchor="middle" letter-spacing="0">11</text>
+<text x="64" y="574" font-size="26" fill="#4D6273" font-weight="400" text-anchor="start" letter-spacing="0">The sample had one evaluator failure. The current export covers 18 tasks and leaves 11 unexported.</text>
+<rect x="64" y="623" width="1472" height="148" rx="8" fill="#F3F7F9" stroke="none" stroke-width="1"/>
+<text x="91" y="666" font-size="22" fill="#4D6273" font-weight="700" text-anchor="start" letter-spacing="1.6">BASELINE TASKS WITH MISSING DELIVERABLES</text>
+<text x="91" y="734" font-size="44" fill="#BA491F" font-weight="700" text-anchor="start" letter-spacing="0">13 of 15</text>
+<text x="284" y="731" font-size="29" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">tasks with automated checks</text>
+<path d="M826 652 L826 743" fill="none" stroke="#CBD7DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="874" y="734" font-size="44" fill="#BA491F" font-weight="700" text-anchor="start" letter-spacing="0">3 of 14</text>
+<text x="1048" y="731" font-size="29" fill="#112B43" font-weight="400" text-anchor="start" letter-spacing="0">rubric-only tasks</text>
+<path d="M64 814 L1536 814" fill="none" stroke="#CBD7DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="64" y="861" font-size="25" fill="#4D6273" font-weight="400" text-anchor="start" letter-spacing="0">The historical comparison combines 18 frozen-harness trials with 11 earlier trials. Each bar covers 29 tasks.</text>
+</svg>

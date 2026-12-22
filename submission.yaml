@@ -1,0 +1,28 @@
+# Copyright 2026 Google LLC
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+# Starts from the official custom-openai sample: the entry name, the model and the env block are changed.
+name: ple-harness
+model_api: google-cloud/gemini-4-neon
+install: >-
+  uv venv --python 3.12 /opt/harness/venv
+  && uv pip install --python /opt/harness/venv/bin/python --no-deps -r {src}/requirements.txt
+serve: /opt/harness/venv/bin/python {src}/serve.py
+# Compact the conversation once the prompt reaches this many tokens (the sample's default, not yet tuned for the model).
+# PLE_OFF switches parts of the harness off. The engineering records (the document register, the coverage pass, and
+# the requirement, check and calculation tools) are off: in our runs they used more of the spend cap than they
+# returned in score. The parts after them are off until a run measures them. The README lists every switch.
+env:
+  COMPACT_AT_TOKENS: "90000"
+  PLE_OFF: "docs,checklist,reqs,calc,kb,spill,checks,solvers,bounds,ledger,coverage,count,calcsheet,review,authority,closure,skills,reverify,calcbounds,crossfile,imports,actions,finalmap,lean,effort,playbook,plateau,digest,rank,rollback,probeos,subagents,reextract,reviewgrade,parallel,checker,exectest,stubs,exitchecks,scoped,mcprank,richread,pdflen,manifestlog,packages,doclevels,bashdesk,objective,allstubs,ifcwrite,docexit,checkexit,namehint,stepeffort,serveroute,checkertest,ocrinferred,clauseorder,reextractall,calccheck,assumptionsin,optional,stagecompact,provenance,asks,escalate,headeronly,independent"
